@@ -1,5 +1,5 @@
-Purpose: a general listing of public & private resources that report on data related to the spread of COVID-19, such as testing status. Utility and reliability of data as it relates to SafeTrace API objectives will need to be continually verified & vetted.
-
+## Purpose:
+A general list of public & private resources that report on numerical data related to the spread of COVID-19, such as testing status. Utility and reliability of data as it relates to SafeTrace API objectives will need to be continually verified & vetted.
 
 ### 1. Source Project: The COVID Tracking Project <br>
 * Project URL: https://covidtracking.com/
